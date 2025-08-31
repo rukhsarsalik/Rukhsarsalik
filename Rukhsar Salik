@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rukhsar Salik | Administrative Professional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4CAF50, #81C784);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        header .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: white;
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        header .btn:hover {
+            background-color: #f4f4f4;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+        }
+
+        .contact a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Responsive */
+        @media(max-width: 600px){
+            header h1{
+                font-size: 2em;
+            }
+            header p{
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Rukhsar Salik</h1>
+    <p>Administrative Assistant | Typist | Freelance Professional</p>
+    <p>“Organized, efficient, and detail-oriented, helping businesses run smoothly.”</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am an experienced administrative professional with a strong background in office management, typing (150 WPM), and team coordination. Passionate about delivering high-quality work and supporting business operations efficiently.</p>
+</section>
+
+<section id="experience">
+    <h2>Experience</h2>
+    <ul>
+        <li><strong>Assistant Manager – ISU (3 years)</strong> – Oversaw daily operations, team coordination, and administrative tasks.</li>
+        <li><strong>Administrative Assistant – Readisuite (2 years)</strong> – Managed schedules, correspondence, and office documentation.</li>
+        <li><strong>Typing Skills:</strong> 150 WPM</li>
+    </ul>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>Bachelors in Administration – San Francisco State University, 2014</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Administrative Support</li>
+        <li>Data Entry / Typing (150 WPM)</li>
+        <li>Office Management</li>
+        <li>Communication & Coordination</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p class="contact">Email: <a href="mailto:rukhsarsaleem@outlook.com">rukhsarsaleem@outlook.com</a></p>
+    <p class="contact">LinkedIn: <a href="https://www.linkedin.com" target="_blank">View Profile</a></p>
+</section>
+
+<footer>
+    &copy; 2025 Rukhsar Salik. All rights reserved.
+</footer>
+
+</body>
+</html>
